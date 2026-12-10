@@ -20,7 +20,7 @@
 
 左侧为输入示例，右侧为使用本技能绘制的结果。图中名称统一中文化，主键只保留一条下划线；7 个属性按规则分为上排 3 个、下排 4 个。
 
-![原始 ER 图到经典实体属性图的转换示例](docs/images/conversion-demo.png)
+![原始 ER 图到经典实体属性图的转换示例](docs/images/conversion-demo.svg)
 
 ### 属性数量与布局规则
 
@@ -28,7 +28,7 @@
 - **5 个及以上属性**：采用“上方属性—中间实体—下方属性”布局。
 - 偶数属性上下均分；奇数属性下排比上排多一个。
 
-![属性数量对应的布局示例](docs/images/layout-rules.png)
+![属性数量对应的布局示例](docs/images/layout-rules.svg)
 
 ## 功能特性
 
@@ -99,7 +99,7 @@
 
 ## 在 WorkBuddy 中安装
 
-1. 打开本仓库的 [`dist/`](dist/) 目录，下载 `classic-er-attribute-diagram-generator-workbuddy-skill-v1.1.1.zip`。
+1. 打开本仓库的 [`SKILL.md`](SKILL.md) 查看完整技能指令。WorkBuddy 可导入的 ZIP 安装包将在后续发布资产中提供。
 2. 打开 WorkBuddy 的技能管理入口。
 3. 选择“添加技能”或“上传技能”。
 4. 上传 ZIP 文件，等待平台完成安全检查和导入。
