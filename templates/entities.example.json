@@ -1,0 +1,27 @@
+{
+  "source_document": "示例数据库设计文档",
+  "entities": [
+    {
+      "source_name": "student_account",
+      "display_name": "学生账户",
+      "source": "数据库设计章节 / 学生账户表",
+      "attributes": [
+        {
+          "source_name": "student_id（主键）",
+          "display_name": "学生ID",
+          "primary_key": true
+        },
+        {
+          "source_name": "password_hash",
+          "display_name": "密码哈希",
+          "primary_key": false
+        },
+        {
+          "source_name": "created_at",
+          "display_name": "创建时间",
+          "primary_key": false
+        }
+      ]
+    }
+  ]
+}
